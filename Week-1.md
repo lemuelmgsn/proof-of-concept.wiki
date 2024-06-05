@@ -1,1 +1,24 @@
-.
+# Analyseren - fase 1
+
+Ontwikkel een interactieve tool die de statische infographic van TNO transformeert naar een dynamische omgeving.
+
+De core funcionaliteit is dan om een pop up te maken waar er meer informatie wordt getoont
+
+***
+
+# Schetsen - fase 1 
+
+Voor deze pagina hebben we eigenlijk 1 pagina nodig maar voor het geval dat JavaScript uitstaatn en de pop-ups niet meer werken hebben we een sitemap gemaakt zodat je naar een andere pagina wordt verstuurd.
+
+## Sitemap
+![Afbeelding van WhatsApp op 2024-06-05 om 11 11 31_3b7a16ca](https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/a207aeea-0acd-426a-8d11-78d55c049b50)
+
+## Wireflow
+
+Als wireflow hebben we een Figma design gekregen: 
+
+https://www.figma.com/design/q5XRoiFZq9mxwyUWTVFjsQ/Infographic-Exposense?node-id=1-9&t=xpp6uuZDW1dvH86M-0
+
+## Breakdownschets
+
+***
