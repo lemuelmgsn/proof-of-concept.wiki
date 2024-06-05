@@ -22,3 +22,17 @@ https://www.figma.com/design/q5XRoiFZq9mxwyUWTVFjsQ/Infographic-Exposense?node-i
 ## Breakdownschets
 
 ***
+
+# Ontwerpen
+
+Voor de afbeeldingen moeten we de vaste hoogte en breedte gebruiken
+
+Voor mobile is het:
+
+![image](https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/5436086e-407a-47a9-bcd0-c2ba8b84aa1b)
+
+Voor desktop is het:
+
+![image](https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/4cd7409b-8e8c-4791-90e5-2bb6df4a051b)
+
+
