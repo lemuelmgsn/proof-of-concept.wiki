@@ -4,6 +4,10 @@ Ontwikkel een interactieve tool die de statische infographic van TNO transformee
 
 De core funcionaliteit is dan om een pop up te maken waar er meer informatie wordt getoont
 
+
+
+[Debriefing](https://github.com/lemuelmgsn/proof-of-concept/wiki/Debriefing)
+
 ***
 
 # Schetsen - fase 1 
