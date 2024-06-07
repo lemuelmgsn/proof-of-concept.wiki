@@ -21,8 +21,15 @@ https://www.figma.com/design/q5XRoiFZq9mxwyUWTVFjsQ/Infographic-Exposense?node-i
 
 ## Breakdownschets
 
+### Voor desktop is het hetzelfde maar dan breder.
+
 ![image](https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/80a7e6e3-ee25-4c3c-9c6d-13ce4300442a)
-Voor desktop is het hetzelfde maar dan breder.
+
+
+### Breakdownschets voor de popup:
+
+![image](https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/167dd8d0-ffb8-4bb3-9475-322a3852b53a)
+
 
 
 ***
