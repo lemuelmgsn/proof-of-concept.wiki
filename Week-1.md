@@ -107,6 +107,6 @@ Hierbij heb ik partials gebruikt voor de header en footer en heb ik ook een part
 
 ### CSS:
 
-Hiernaast heb ik ook met CSS de styling gedaan om de huisstijl/voorbeeld na te maken van het [DPI Figma Design}(https://www.figma.com/design/q5XRoiFZq9mxwyUWTVFjsQ/Infographic-Exposense?node-id=822-73028&t=O0QyPhTv8Qlx9AIp-0). Hierbij heb ik ook al hover states gemaakt.
+Hiernaast heb ik ook met CSS de styling gedaan om de huisstijl/voorbeeld na te maken van het [DPI Figma Design](https://www.figma.com/design/q5XRoiFZq9mxwyUWTVFjsQ/Infographic-Exposense?node-id=822-73028&t=O0QyPhTv8Qlx9AIp-0). Hierbij heb ik ook al hover states gemaakt.
 
 
