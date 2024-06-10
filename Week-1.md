@@ -50,4 +50,63 @@ Voor desktop is het:
 
 ![image](https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/4cd7409b-8e8c-4791-90e5-2bb6df4a051b)
 
+***
+
+# Bouwen - fase 1
+
+Ik ben als eerst begonnen in de server.js met het aanmaken van routes om de data op te halen uit de api.
+
+```
+const apiUrl = 'https://fdnd-agency.directus.app/items/DPI_TNO?fields=*.*.*.*'
+
+app.get('/', function(request, response) {
+  fetchJson(apiUrl).then((apiData) => {
+    response.render('index', {
+      tno: apiData.data})
+  });
+})
+
+```
+
+# Bouwen - fase 2
+
+### HTML:
+
+Met het bouwen ben ik als eerst begonnen met de HTML structuur. 
+
+Hierbij heb ik partials gebruikt voor de header en footer en heb ik ook een partial gebruikt voor de svg van de button.
+
+```
+<%- include('./partials/head') %>
+
+<main>
+
+<section class="intro">
+    <% tno.forEach(tno => {%>
+        <div class="intro-div">
+            <h1>Exposense</h1>
+            <p><%= tno.intro %></p>
+            <p><%= tno.content %></p>
+        </div>
+       
+        <% tno.chapters.forEach(chapter => {%>
+
+        <article class="popup-cards">
+            <button class="close-btn"><%- include('./partials/close-btn') %></button>
+            <h2><%= chapter.title %></h2>
+            <p><%- chapter.content %></p>
+            <a href="/" class="bekijk-video">Bekijk de video -></a>
+        </article>
+
+        <%}) %>
+
+    <%}) %>
+</section>
+
+```
+
+### CSS:
+
+Hiernaast heb ik ook met CSS de styling gedaan om de huisstijl/voorbeeld na te maken van het [DPI Figma Design}(https://www.figma.com/design/q5XRoiFZq9mxwyUWTVFjsQ/Infographic-Exposense?node-id=822-73028&t=O0QyPhTv8Qlx9AIp-0). Hierbij heb ik ook al hover states gemaakt.
+
 
