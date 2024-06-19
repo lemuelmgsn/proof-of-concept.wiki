@@ -193,3 +193,27 @@ In deze versie van de code heeft de ai extra console.error berichten toegevoegd 
 
 Na het aanpassen van mijn code is de button uiteindelijk wel werkend geworden.
 
+***
+
+# Analyseren - fase 4
+
+We hebben deze keer alle complete svg's gekregen dus nu kon ik aan de slag met het interactief maken van de infographic.
+
+# Bouwen - fase 6
+
+Ik heb als eerst de basis svg in een partial gezet zodat de hele svg niet in de html zit.
+
+```
+<section class="intro">
+    <% tno.forEach(tno => {%>
+        <div class="intro-div">
+            <h1>Exposense</h1>
+            <p><%= tno.intro %></p>
+            <p><%= tno.content %></p>
+
+            <%- include('./partials/infographic-svg') %>       
+        </div>
+
+    <%}) %>
+</section>
+```
