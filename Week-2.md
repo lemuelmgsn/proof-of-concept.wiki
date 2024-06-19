@@ -104,7 +104,7 @@ a{
 
 # Testen - fase 2
 
-Het bouwen van de popup is er uiteindelijk zo uit gaan zien:
+De styling van de popup is er uiteindelijk zo uit gaan zien:
 
 Dit is niet helemaal wat ik wilde omdat de close button en "bekijk de video" button van het Figma design aan de rechter kant van het kaartje zitten. Ik wist nog niet hoe ik dat aan de rechter kant kon verplaatsen.
 
@@ -112,7 +112,84 @@ Dit is niet helemaal wat ik wilde omdat de close button en "bekijk de video" but
 
 ***
 
+# Bouwen - fase 5
 
+Ik ben tot slot begonnen met Javascript om de button functionerend te maken. Dit heb ik gemaakt met behulp van een YouTube tutorial.
 
+```
+function createPopup (id){
+    let popupNode = document.querySelector(id);
+    let overlay = popupNode.querySelector(".overlay");
+    let closeBtn = popupNode.querySelector(".close-btn");
+    function openPopup(){
+        popupNode.classList.add("active")
+    }
+    function closePopup(){
+        popupNode.classList.remove("active")
+    }
+    overlay.addEventlistener("click", closePopup);
+    closeBtn.addEventlistener("click", closePopup);
+    return openPopup;
+}
 
+let popup = createPopup("#popup");
+document.querySelector("#open-popup").addEventListener("click", popup)
+console.log(popup)
+
+```
+# Testen - fase 3
+
+Na het bouwen van de button heb ik getest of het werkte maar ik kreeg steeds een error. Ik kreeg steeds een error dat overlay.AddEventlistener geen functie is.
+
+![image](https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/4012f414-2c20-45cf-81cf-26645a862cb5)
+
+Hiervoor heb ik aan chatgpt gevraagd wat er verkeerd ging en kreeg ik dit als antwoord:
+
+De foutmelding Uncaught TypeError: overlay.addEventlistener is not a function geeft aan dat er nog steeds een probleem is met de methode addEventListener. Controleer de juiste spelling en dat de elementen correct worden geselecteerd. Hier is de bijgewerkte versie van je code met extra debug-informatie:
+
+```
+function createPopup(id) {
+    let popupNode = document.querySelector(id);
+    if (!popupNode) {
+        console.error(`Element with id ${id} not found.`);
+        return;
+    }
+
+    let overlay = popupNode.querySelector(".overlay");
+    if (!overlay) {
+        console.error(`Overlay element not found in ${id}.`);
+        return;
+    }
+
+    let closeBtn = popupNode.querySelector(".close-btn");
+    if (!closeBtn) {
+        console.error(`Close button element not found in ${id}.`);
+        return;
+    }
+
+    function openPopup() {
+        popupNode.classList.add("active");
+    }
+
+    function closePopup() {
+        popupNode.classList.remove("active");
+    }
+
+    overlay.addEventListener("click", closePopup);
+    closeBtn.addEventListener("click", closePopup);
+
+    return openPopup;
+}
+
+let popup = createPopup("#popup");
+if (popup) {
+    document.querySelector("#open-popup").addEventListener("click", popup);
+} else {
+    console.error("Popup initialization failed.");
+}
+
+```
+In deze versie van de code heeft de ai extra console.error berichten toegevoegd om ervoor te zorgen dat je weet of de elementen correct worden gevonden. Met deze aanpassingen krijg je meer inzicht in waar het misgaat als er een probleem is met het vinden van de elementen. Dit kan je helpen om de fout sneller te vinden en op te lossen.
+
+Na het aanpassen van mijn code is de button uiteindelijk wel werkend geworden.
 
