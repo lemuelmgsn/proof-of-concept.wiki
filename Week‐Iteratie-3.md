@@ -145,5 +145,28 @@ Tot slot heb ik de popups met media querys gemaakt voor desktop.
   }
 ```
 
+***
+# Testen - fase 4 - Performance & Accessibility
+
+### Ik heb voor mijn website ook een performance test gedaan, hieruit kreeg ik een score van 95. 
+
+
+<img src="https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/799d2c33-0df6-4119-82fd-37df913a165e" width="700" height="400">
+
+
+<img src="https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/fcbc7d00-e9e2-4806-b64b-93519fbd52a6" width="500" height="300">
+
+
+<img src="https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/9cee1b97-7810-4f7d-a9b2-d9e87db983f1" width="400" height="400">
+
+
+### Naast de performance test heb ik ook een Accessibility test gedaan. Ik kreeg als eerste resultaten een score van 77. Maar na het toevoegen van een aria-label bij een link en alt-text bij een image heb ik snel een score gekregen van 100.
+
+<img src="https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/87da0120-e30b-4622-811a-150238d22ad4" width="400" height="400">
+
+<img src="https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/b1ac1528-0bb7-4141-8623-aa9d934dcd77" width="700" height="400">
+
+
+
 
 
