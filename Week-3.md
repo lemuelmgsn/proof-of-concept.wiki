@@ -1,3 +1,12 @@
+# Integreren - fase 1
+
+De website staat ook live gepubliceerd op: https://proof-of-concept-k9gs.onrender.com/
+
+Voor het live zetten van de website heb ik Render gebruikt.
+
+***
+
+
 # Analyseren/Ontwerpen - fase 4 & fase 3
 
 Doordat de svg zo groot is had ik moeite met het maken van de knopjes voor de interactie. Hiervoor heb ik samen met een docent (Sanne) gezeten om het makkelijker te maken. Hiervoor heeft hij in een (adobe)illustrator de svg geopend en heeft hij verschillende lagen gemaakt/bijgewerkt waarvan eentje voor de buttons id en eentje van de gehele template. Hier heeft hij met de illustrator de svg's bij elkaar geselecteerd en er een groep van gemaakt en heeft hij ook een eigen id meegegeven. Uiteindelijk worden die groepen svg's 1 button. Na dit kon ik verder met het maken van de website.
