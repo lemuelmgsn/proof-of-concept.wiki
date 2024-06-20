@@ -162,6 +162,22 @@ Tot slot heb ik de popups met media querys gemaakt voor desktop.
 
 ### Naast de performance test heb ik ook een Accessibility test gedaan. Ik kreeg als eerste resultaten een score van 77. Maar na het toevoegen van een aria-label bij een link en alt-text bij een image heb ik snel een score gekregen van 100.
 
+```
+        <article class="popup-cards">
+            <!-- <div class="overlay"></div> -->
+            <a href="/" class="close-btn" aria-label="Sluit knopje"><%- include('./partials/close-btn') %></a>
+                <div class="card-content">
+                    <img src="/svg/exposense SVG/<%= chapter.title %>.svg" class="svg-image" alt="foto">
+                        <div>
+                            <h2><%= chapter.title %></h2>
+                            <p><%- chapter.content %></p> 
+                        </div>
+                </div>
+            
+            <a href="<%= chapter.video_url %>" class="bekijk-video" aria-label="Bekijk de video">Bekijk de video -></a>
+        </article>
+```
+
 <img src="https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/87da0120-e30b-4622-811a-150238d22ad4" width="400" height="400">
 
 <img src="https://github.com/lemuelmgsn/proof-of-concept/assets/144004180/b1ac1528-0bb7-4141-8623-aa9d934dcd77" width="700" height="400">
